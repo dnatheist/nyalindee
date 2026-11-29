@@ -49,8 +49,17 @@ Host is usually something like `ftp.nyalindee.au` or the server hostname from yo
 - Prefix history (John & Helen Couch, around 1968) should be confirmed if a precise year is required.
 - Photos in `images/` are **interim** Red Poll imagery until dedicated Nyalindee herd/place photos are supplied.
 
+## Brand assets
+
+Official header artwork from the stud lives in `images/`:
+
+- `header-mark.jpg` — wordmark + genomic cow mark (nav / hero brand signal)
+- `header-full.jpg` — same mark with contact strip (secondary brand band)
+
 ## Contact on the site
 
 - https://nyalindee.au  
-- alan@couch.net.au · cheryl@couch.net.au · 0400 187 260  
-- Cleatmore, 3785 Cooma Road, Krawarree NSW 2622
+- nyalindee@redpoll.au · +61 400 187 260  
+- alan@couch.net.au · cheryl@couch.net.au  
+- Cleatmore, 3785 Cooma Road, Krawarree NSW 2622  
+- ARPCBI member · Performance recorded · Genomically assessed
